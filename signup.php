@@ -11,7 +11,7 @@
         body {
             font-family: 'Vazir', sans-serif;
             direction: rtl;
-            text-align: right;
+            text-align: right ;
         }
     </style>
     <script>
